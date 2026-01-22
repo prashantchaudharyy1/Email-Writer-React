@@ -28,15 +28,12 @@ function App() {
   const [mode, setMode] = useState(
     localStorage.getItem("theme") || "light"
   );
- 
-
 
   const [emailContent, setEmailContent] = useState("");
   const [tone, setTone] = useState("");
   const [generatedReply, setGeneratedReply] = useState("");
   const [loading, setLoading] = useState(false);
 
-  // Snackbar state
   const [snackbar, setSnackbar] = useState({
     open: false,
     message: "",
@@ -170,7 +167,7 @@ function App() {
               Generate AI Reply
             </Button>
 
-            {/* Skeleton Loader */}
+            {/* Loading Skeleton */}
             {loading && (
               <Box mt={4}>
                 <Skeleton variant="text" height={30} width="40%" />
@@ -208,6 +205,47 @@ function App() {
             )}
           </Paper>
         </Container>
+
+        {/* 🌟 PREMIUM TRADEMARK */}
+        <Box textAlign="center" mt={7} sx={{ userSelect: "none" }}>
+          <Typography
+            variant="h6"
+            sx={{
+              fontWeight: 800,
+              letterSpacing: "0.18em",
+              background: "linear-gradient(90deg, #ffecd2, #fcb69f)",
+              WebkitBackgroundClip: "text",
+              WebkitTextFillColor: "transparent",
+              textTransform: "uppercase",
+              textShadow: "0 0 22px rgba(255,236,210,0.45)"
+            }}
+          >
+            Prashant Chaudharyy
+          </Typography>
+
+        <Typography
+  component="a"
+  href="https://www.linkedin.com/in/prashant-chaudhary-a87a68397/"
+  target="_blank"
+  rel="noopener noreferrer"
+  variant="caption"
+  sx={{
+    display: "inline-block",
+    mt: 0.7,
+    letterSpacing: "0.15em",
+    color: "rgba(255,255,255,0.85)",
+    textDecoration: "none",
+    transition: "all 0.3s ease",
+    "&:hover": {
+      color: "#0A66C2",
+      textShadow: "0 0 12px rgba(10,102,194,0.6)"
+    }
+  }}
+>
+  Prashant Chaudhary Linkedin
+</Typography>
+
+        </Box>
 
         {/* Snackbar */}
         <Snackbar
